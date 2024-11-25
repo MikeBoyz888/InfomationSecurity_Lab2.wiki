@@ -1,11 +1,2 @@
-# Lab #2, 19110054, Mai Dang Quang, INSE331280E_01FIE
-**Question 1** Conduct transfering a single plaintext file between 2 computers
-**Answer**
-## 1. Create a text file named `plain3.txt`:
-*We write a message and save it in the text file:*<br>
-
-``sh
-echo "We will go west when the church bell ring." > plain3.txt
-```
-<img width="500" alt="Screenshot" src=""><br>
+![PlainText](https://github.com/user-attachments/assets/a784e023-b112-4520-8044-70941435f205)
 
