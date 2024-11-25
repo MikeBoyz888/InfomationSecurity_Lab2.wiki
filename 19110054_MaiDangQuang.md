@@ -7,4 +7,4 @@
 ```sh
 echo "We will go west when the church bell ring." > plain3.txt
 ```
-<img width="500" alt="Screenshot" src="https://github.com/user-attachments/assets/c7096f45-2d03-446e-8a8e-3b3859621258raw=true"><br>
+<img width="500" alt="Screenshot" src="https://private-user-images.githubusercontent.com/95457361/389349636-c7096f45-2d03-446e-8a8e-3b3859621258.png?raw=true"><br>
