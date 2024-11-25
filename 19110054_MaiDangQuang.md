@@ -1,6 +1,10 @@
 # Lab #2, 19110054, Mai Dang Quang, INSE331280E_01FIE
-**Question 1** Conduct transfering a single plaintext file between 2 computers
-**Answer**
+# Task 1: Transfer files between computers
+**Question 1**: 
+Conduct transfering a single plaintext file between 2 computers, 
+Using openssl to implementing measures manually to ensure file integerity and authenticity at sending side, 
+then veryfing at receiving side.
+**Answer 1**
 ## 1. Create a text file named `plain3.txt`:
 *We write a message and save it in the text file:*<br>
 
@@ -26,5 +30,25 @@ openssl rsa -in private.pem -pubout -out public.pem
 ```sh
 openssl dgst -sha256 -sign private.pem -out signature.bin plain3.txt
 ```
+ 
+### 5. Transfer the file including plain text, public key and digital signature to the receiving
 
+### 6. On the receiving, verify the digital signature
 
+```sh
+openssl dgst -sha256 -verify public.pem -signature signature.bin plain3.txt
+```
+
+# Task 2: Transfering encrypted file and decrypt it with hybrid encryption. 
+**Question 1**
+Conduct transfering a file (deliberately choosen by you) between 2 computers. 
+The file is symmetrically encrypted/decrypted by exchanging secret key which is encrypted using RSA. 
+All steps are made manually with openssl at the terminal of each computer.
+
+**Answer 1**
+## 1. Create a text file named `plain4.txt`
+*Write a message and save it in the text file*<br>
+
+```sh
+echo "There are 3 coming to the port." > plain4.txt
+```
